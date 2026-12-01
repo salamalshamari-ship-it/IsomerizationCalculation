@@ -1,0 +1,1724 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+    <TextView
+        style="@style/IsoSectionTitle"
+        android:text="Make Up" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoColHeader"
+            android:layout_width="64dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="4dp"
+            android:text="Component" />
+
+        <TextView
+            style="@style/IsoColHeader"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="Input (%)" />
+
+        <TextView
+            style="@style/IsoColHeader"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:maxLines="2"
+            android:text="M.Wt Contribution&#10;(g/mol)" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="H₂" />
+
+        <EditText
+            android:id="@+id/input_h2"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_h2"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="C1" />
+
+        <EditText
+            android:id="@+id/input_c1"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_c1"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="C2" />
+
+        <EditText
+            android:id="@+id/input_c2"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_c2"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="C3" />
+
+        <EditText
+            android:id="@+id/input_c3"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_c3"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="iC4" />
+
+        <EditText
+            android:id="@+id/input_ic4"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_ic4"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="nC4" />
+
+        <EditText
+            android:id="@+id/input_nc4"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_nc4"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="iC5" />
+
+        <EditText
+            android:id="@+id/input_ic5"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_ic5"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="nC5" />
+
+        <EditText
+            android:id="@+id/input_nc5"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_nc5"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="?attr/textInputOutlinedStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Make Up Flowrate"
+        app:suffixText="kg/hr">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/input_makeup_flowrate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="numberDecimal"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.card.MaterialCardView
+        style="?attr/materialCardViewOutlinedStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:cardBackgroundColor="@color/surface"
+        app:cardCornerRadius="12dp"
+        app:strokeColor="@color/outline">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                style="@style/IsoCardLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Avg. M.Wt (g/mol)" />
+            <TextView
+                android:id="@+id/tv_avg_mw"
+                style="@style/IsoCardValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0.0" />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="6dp"
+                android:background="@color/outline" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/IsoCardLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Σ Input (%)" />
+
+                <TextView
+                    android:id="@+id/tv_sum_makeup"
+                    style="@style/IsoKvValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0.00" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/IsoCardLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Molar Flowrate (kmol/hr)" />
+
+                <TextView
+                    android:id="@+id/tv_molar_flowrate"
+                    style="@style/IsoKvValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0.0" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/IsoCardLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="H₂ Molar Flowrate (kmol/hr)" />
+
+                <TextView
+                    android:id="@+id/tv_h2_molar_flowrate"
+                    style="@style/IsoKvValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0.0" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        style="@style/IsoSectionTitle"
+        android:text="Recycle Gas" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoColHeader"
+            android:layout_width="64dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="4dp"
+            android:text="Component" />
+
+        <TextView
+            style="@style/IsoColHeader"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp"
+            android:text="Input (%)" />
+
+        <TextView
+            style="@style/IsoColHeader"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:maxLines="2"
+            android:text="M.Wt Contribution&#10;(g/mol)" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="H₂" />
+
+        <EditText
+            android:id="@+id/input_h2_recycle"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_h2_recycle"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="C1" />
+
+        <EditText
+            android:id="@+id/input_c1_recycle"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_c1_recycle"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="C2" />
+
+        <EditText
+            android:id="@+id/input_c2_recycle"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_c2_recycle"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="C3" />
+
+        <EditText
+            android:id="@+id/input_c3_recycle"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_c3_recycle"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="iC4" />
+
+        <EditText
+            android:id="@+id/input_ic4_recycle"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_ic4_recycle"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="nC4" />
+
+        <EditText
+            android:id="@+id/input_nc4_recycle"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_nc4_recycle"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="iC5" />
+
+        <EditText
+            android:id="@+id/input_ic5_recycle"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_ic5_recycle"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="64dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="nC5" />
+
+        <EditText
+            android:id="@+id/input_nc5_recycle"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:layout_marginEnd="4dp" />
+
+        <TextView
+            android:id="@+id/mw_nc5_recycle"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="?attr/textInputOutlinedStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Recycle Gas Flowrate"
+        app:suffixText="t/hr">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/input_recycle_flowrate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="numberDecimal"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.card.MaterialCardView
+        style="?attr/materialCardViewOutlinedStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:cardBackgroundColor="@color/surface"
+        app:cardCornerRadius="12dp"
+        app:strokeColor="@color/outline">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                style="@style/IsoCardLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Avg. M.Wt (g/mol)" />
+            <TextView
+                android:id="@+id/tv_avg_mw_recycle"
+                style="@style/IsoCardValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0.0" />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="6dp"
+                android:background="@color/outline" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/IsoCardLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Σ Input (%)" />
+
+                <TextView
+                    android:id="@+id/tv_sum_recycle"
+                    style="@style/IsoKvValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0.00" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/IsoCardLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Molar Flowrate (kmol/hr)" />
+
+                <TextView
+                    android:id="@+id/tv_molar_flowrate_recycle"
+                    style="@style/IsoKvValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0.0" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/IsoCardLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="H₂ Molar Flowrate (kmol/hr)" />
+
+                <TextView
+                    android:id="@+id/tv_h2_molar_flowrate_recycle"
+                    style="@style/IsoKvValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0.0" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        style="@style/IsoSectionTitle"
+        android:text="Feed Components" />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoColHeader"
+            android:layout_width="124dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="4dp"
+            android:text="Component" />
+
+        <TextView
+            style="@style/IsoColHeader"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1"
+            android:text="Area (%)" />
+
+        <TextView
+            style="@style/IsoColHeader"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:maxLines="2"
+            android:text="M.Wt Contribution&#10;(g/mol)" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="IC4"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_ic4_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_ic4_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="NC4"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_nc4_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_nc4_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="IC5"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_ic5_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_ic5_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="NC5"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_nc5_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_nc5_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="2.2 DMB"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_22dmb_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_22dmb_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="C.P"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_cp_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_cp_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="2.3 DMB"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_23dmb_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_23dmb_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="2. MP"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_2mp_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_2mp_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="3. MP"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_3mp_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_3mp_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="N.HEX"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_nc6_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_nc6_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="2.2 DMP-C7"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_22dmpc7_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_22dmpc7_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="M.C.P"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_mcp_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_mcp_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="2.4-DMP-C7"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_24dmpc7_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_24dmpc7_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="BEN"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_benzene_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_benzene_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="C.HEX"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_chx_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_chx_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="2.M-HEX-C7"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_2mhexc7_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_2mhexc7_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="2.3-DMP-C7"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_23dmpc7_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_23dmpc7_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="3M-HEX-C7"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_3mhexc7_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_3mhexc7_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="CIS-1.3-DMCP-C7"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_cis13dmcpc7_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_cis13dmcpc7_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="TRANS-1.3-DMCP-C7"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_trans13dmcpc7_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_trans13dmcpc7_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="N-HEP-C7"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_nhepc7_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_nhepc7_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:layout_marginTop="6dp"
+        android:baselineAligned="false"
+        android:orientation="horizontal">
+
+        <TextView
+            style="@style/IsoCellLabel"
+            android:layout_width="124dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:text="M.C.H-C7"
+            app:autoSizeMaxTextSize="14sp"
+            app:autoSizeMinTextSize="9sp"
+            app:autoSizeStepGranularity="1sp"
+            app:autoSizeTextType="uniform" />
+
+        <EditText
+            android:id="@+id/area_mchc7_product"
+            style="@style/IsoInput"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_marginEnd="4dp"
+            android:layout_weight="1" />
+
+        <TextView
+            android:id="@+id/mw_mchc7_product"
+            style="@style/IsoResultCell"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="0.0" />
+    </LinearLayout>
+
+    <com.google.android.material.textfield.TextInputLayout
+        style="?attr/textInputOutlinedStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="Feed Flowrate"
+        app:suffixText="t/hr">
+
+        <com.google.android.material.textfield.TextInputEditText
+            android:id="@+id/input_feed_flowrate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:imeOptions="actionDone"
+            android:importantForAutofill="no"
+            android:inputType="numberDecimal"
+            android:maxLines="1" />
+    </com.google.android.material.textfield.TextInputLayout>
+
+    <com.google.android.material.card.MaterialCardView
+        style="?attr/materialCardViewOutlinedStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        app:cardBackgroundColor="@color/surface"
+        app:cardCornerRadius="12dp"
+        app:strokeColor="@color/outline">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                style="@style/IsoCardLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Avg. M.Wt (g/mol)" />
+            <TextView
+                android:id="@+id/tv_avg_mw_product"
+                style="@style/IsoCardValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0.0" />
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="6dp"
+                android:background="@color/outline" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/IsoCardLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Σ Input (%)" />
+
+                <TextView
+                    android:id="@+id/tv_sum_product"
+                    style="@style/IsoKvValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0.00" />
+            </LinearLayout>
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    style="@style/IsoCardLabel"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Molar Flowrate (kmol/hr)" />
+
+                <TextView
+                    android:id="@+id/tv_molar_flowrate_feed"
+                    style="@style/IsoKvValue"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="0.0" />
+            </LinearLayout>
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+    <com.google.android.material.card.MaterialCardView
+        style="?attr/materialCardViewOutlinedStyle"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        app:cardBackgroundColor="@color/surface"
+        app:cardCornerRadius="12dp"
+        app:strokeColor="@color/outline">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                style="@style/IsoCardLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="H₂/HC Ratio (mol/mol)" />
+            <TextView
+                android:id="@+id/tv_h2_hc_ratio"
+                style="@style/IsoCardValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0.0" />
+        </LinearLayout>
+    </com.google.android.material.card.MaterialCardView>
+
+</LinearLayout>

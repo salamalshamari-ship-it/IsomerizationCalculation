@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Surfaces -->
+    <color name="screen_bg">#F2F4F5</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="outline">#C9D2D8</color>
+    <!-- Text -->
+    <color name="ink">#101C24</color>
+    <color name="ink_muted">#566873</color>
+    <!-- Accent: used for the selected tab and for result figures -->
+    <color name="accent">#0A5C86</color>
+    <color name="accent_container">#E1EEF5</color>
+</resources>
